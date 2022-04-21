@@ -1,6 +1,8 @@
 ### Bit File ID (BFID)
 
-The BFID is the identifier used to uniquely specify files in the Enstore database. The BFID has the following structure:
+The BFID is the identifier used to uniquely specify files in the Enstore database. Note, however, that Enstore also uses (filesize, crc) to determine file uniqueness. So, Enstore may consider two files with distinct BFIDs to be the same if their filesize and crc match.
+
+The BFID has the following structure:
 
 [<prefix{4}>|<timestamp{10}>|<counter{5}>]
 
