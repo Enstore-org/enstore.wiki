@@ -1,0 +1,1 @@
+The PNFSID is the identifier saved in the PNFS namespace used to uniquely identify Enstore files.
