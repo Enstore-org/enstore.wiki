@@ -4,11 +4,9 @@ The PNFSID is the identifier saved in the PNFS namespace used to uniquely identi
 
 ## Usage
 
-PNFSID can be used to look up files in the Enstore DB, and retrieved from Enstore DB, or from PNFS using `cat`. Examples:
+PNFSID can be used to look up files in the Enstore DB.
 
 _(this is fake data)_
-
-Usage:
 ```
 [enstore@enstoremach01 ~]# enstore info --file 0000123ABC456DEF123ABC456DEF123ABC45
 {'active_package_files_count': None,
@@ -42,7 +40,11 @@ Usage:
  'wrapper': 'cpio'}
 ```
 
-Retrieval:
+## Retrieval:
+
+The PNFSID can be retrieved from Enstore DB using alternative file IDs, or from PNFS using `cat`.
+
+_(this is fake data)_
 ```
 [enstore@enstoremach01 ~]# enstore info --file CDMS146113845800001 | grep pnfsid
  'pnfsid': '0000123ABC456DEF123ABC456DEF123ABC45',
