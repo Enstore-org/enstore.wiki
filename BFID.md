@@ -3,6 +3,7 @@
 The BFID is the identifier used to uniquely specify files in the Enstore database. The BFID has the following structure:
 
 [<prefix{4}>|<timestamp{10}>|<counter{5}>]
+
 For example, CDMS146237731400003:
 * prefix=CDMS
 * timestamp=1462377314 (Wed May  4 10:55:14 2016, that’s the creation time)
