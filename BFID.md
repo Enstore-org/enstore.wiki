@@ -7,6 +7,6 @@ The BFID is the identifier used to uniquely specify files in the Enstore databas
 For example, CDMS146237731400003:
 * prefix=CDMS
 * timestamp=1462377314 (Wed May  4 10:55:14 2016, that’s the creation time)
-* counter=00003 (This was the 4th file written during the second specified by <timestamp>)
+* counter=00003 (This was the 4th file written during the second specified by timestamp)
 
 BFIDs are also stored in PNFS layer 1 by the encp client.
