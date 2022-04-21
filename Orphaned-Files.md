@@ -29,7 +29,7 @@ After confirming the file was duplicated elsewhere as follows:
 1. Confirm filename exists and has valid namespace ID (see e.g. [[PNFSID]])
 1. Confirm namespace ID exists in Enstore using `enstore --file $namespace_id`
 
-It is safe to mark the BFID with the missing file namespace ID deleted, and retry the migration:
+It is safe to mark the [[BFID]] with the missing file namespace ID deleted, and retry the migration:
 
 ```
 [enstore@enstoremach01]$ enstore file --modify CDMS1199382731400004 "deleted=y"
