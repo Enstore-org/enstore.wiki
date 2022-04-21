@@ -22,7 +22,7 @@ _(IDs have been modified)_
 Wed Apr  6 06:43:28 2022 READ_1 COPYING_TO_DISK reading file CDMS1199382731400004: (<type 'exceptions.OSError'>, [Errno 2] No such file or directory: PNFS ID not found: 000007AB15B6120A444DDN26467E54D18832FF) ... ERROR
 ```
 
-### Resolution
+#### Resolution
 
 After confirming the file was duplicated elsewhere as follows:
 1. Look up file name in namespace
