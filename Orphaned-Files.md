@@ -18,11 +18,18 @@ This sequence of events results in a file which seems to be valid according to t
 Orphaned files can lead to issues during migration and replication processes. This will typically take the form of the operation failing due to a missing file namespace ID (e.g. [[PNFSID]]). For example, the following error during migration was caused by an orphaned file:
 
 _(IDs have been modified)_
-```Wed Apr  6 06:43:28 2022 READ_1 COPYING_TO_DISK reading file CDMS1199382731400004: (<type 'exceptions.OSError'>, [Errno 2] No such file or directory: PNFS ID not found: 000007AB15B6120A444DDN26467E54D18832FF) ... ERROR```
+```
+Wed Apr  6 06:43:28 2022 READ_1 COPYING_TO_DISK reading file CDMS1199382731400004: (<type 'exceptions.OSError'>, [Errno 2] No such file or directory: PNFS ID not found: 000007AB15B6120A444DDN26467E54D18832FF) ... ERROR
+```
 
 ### Resolution
 
-After confirming the file was duplicated elsewhere (this can be done by looking up the file name in the namespace, and confirming there is a file there with a valid ID stored elsewhere in Enstore), it is safe to mark the BFID with the missing file namespace ID deleted, and retry the migration:
+After confirming the file was duplicated elsewhere as follows:
+1. Look up file name in namespace
+1. Confirm filename exists and has valid namespace ID (see e.g. [[PNFSID]])
+1. Confirm namespace ID exists in Enstore using `enstore --file $namespace_id`
+
+It is safe to mark the BFID with the missing file namespace ID deleted, and retry the migration:
 
 ```
 [enstore@enstoremach01]$ enstore file --modify CDMS1199382731400004 "deleted=y"
