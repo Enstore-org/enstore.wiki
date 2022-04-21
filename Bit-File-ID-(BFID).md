@@ -21,6 +21,8 @@ BFIDs are also stored in PNFS layer 1 by the encp client.
 
 BFIDs are commonly used to look up files in the Enstore database as follows:
 
+_(this is fake data)_
+
 ```
 [root@fdm1808 ~]# enstore info --file CDMS146113845800001
 {'active_package_files_count': None,
