@@ -6,8 +6,8 @@ This typically does not cause adverse runtime effects, except for wasted tape sp
 
 ## Causes
 
-When a file write to Enstore is perceived to fail, Enstore deletes the file entry in its namespace (e.g. PNFS). Later, a cron job ensures that the corresponding file is deleted in the Enstore database. An orphaned file can occur when both:
-* The file is successfully written to tape, but Enstore believes the write failed
+When a file write to Enstore is perceived to fail, encp deletes the file entry in the namespace (e.g. PNFS). Later, a cron job ensures that the corresponding file is deleted in the Enstore database. An orphaned file can occur when both:
+* The file is successfully written to tape, but encp believes the write failed
 * The cronjob fails to mark the file deleted in the Enstore database
 
 This sequence of events results in a file which seems to be valid according to the Enstore database, but the file's corresponding namespace entry (e.g. [[PNFSID]]) doesn't exist in the file namespace (e.g. PNFS).
