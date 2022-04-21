@@ -42,7 +42,7 @@ _(this is fake data)_
 
 ## Retrieval:
 
-The PNFSID can be retrieved from Enstore DB using alternative file IDs such as [BFID], or from PNFS using `cat`.
+The PNFSID can be retrieved from Enstore DB using alternative file IDs such as [[BFID]], or from PNFS using `cat`.
 
 _(this is fake data)_
 ```
