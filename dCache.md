@@ -6,7 +6,7 @@ DCache is a disk-based storage service, which can be configured to use Enstore f
 
 Data stored in dCache is assigned to a pool which defines the storage requirements, such as replication count and storage class, for that data. Pools can be individually configured to archive data to tape or to retain all data on disk.
 
-A dCache deployment typically consists of server nodes that provide interfaces to file transfer clients, and pool nodes that provide storage. Files are organized using a PNFS namespace, and tracked using [[PNFSID]]s. As such, users cans use [[PNFSID]]s explicitly to read/write files to dCache, but more typically interact via the POSIX-like namespace provided by PNFS.
+A dCache deployment typically consists of server nodes that provide interfaces to file transfer clients, and pool nodes that provide storage. Files are organized using a PNFS namespace, and tracked using [[PNFSID]]. As such, users cans use [[PNFSID]] explicitly to read/write files to dCache, but more typically interact via the POSIX-like namespace provided by PNFS.
 
 ## File Transfer
 
