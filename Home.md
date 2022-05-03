@@ -1,6 +1,6 @@
 Welcome to the Enstore wiki!
 
-Here we document Enstore processes, policies, and some of the more complicated code interactions.
+Here we document Enstore processes, policies, and some useful terminology.
 
 We also have some PDF documentation, in the form of our User and Admin Guides, which can be found at the links below:
 
