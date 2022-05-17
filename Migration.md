@@ -29,9 +29,7 @@ To create a new copy of the source data on the new media:
 ** This is just an arbitrary design decision — easier for debugging.
 * The destination file has its own [[bfid]] and file record in enstoredb, and [[pnfsid]] and layers in [[PNFS]].
 
-```
 ![Enstore migration: copying](https://github.com/Enstore-org/enstore/blob/develop/doc/migration/copying.png?raw=true)
-```
 
 ### Metadata Swap
 
