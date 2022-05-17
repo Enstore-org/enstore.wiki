@@ -41,7 +41,7 @@ To update source file's [[PNFS]] metadata so to match the destination file, with
 ** in enstoredb, the pnfs_id on the destination file record (which up until now pointed to the file under /Migration/) is set to the source file's pnfs_id.
 ** in enstoredb, the pnfs_path in the destination file record is set to the source file’s pnfs_path (the one without /Migration/ in it).
 
-![Enstore migration: metadata_swap](https://github.com/Enstore-org/enstore/blob/develop/doc/migration/metadata_swap.png?raw=true)
+> ![Enstore migration: metadata_swap](https://github.com/Enstore-org/enstore/blob/develop/doc/migration/metadata_swap.png?raw=true)
 
 ### Scanning
 
@@ -59,7 +59,7 @@ To clean up source file metadata and migration artifacts:
 * Remove destination file’s entry from [[PNFS]].
 ** This is no longer needed as the source file's entry in [[PNFS]] has been updated to reference the destination file in Enstore.
 
-![Enstore migration: finalize](https://github.com/Enstore-org/enstore/blob/develop/doc/migration/cleanup.png?raw=true)
+> ![Enstore migration: finalize](https://github.com/Enstore-org/enstore/blob/develop/doc/migration/cleanup.png?raw=true)
 
 ## Volume Migration
 
