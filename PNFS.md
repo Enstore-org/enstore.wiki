@@ -93,6 +93,6 @@ origdrive: emv11223:/dev/rmt/123abc:12345ABCDE
 crc: 1111222
 ```
 
-Writing layers cannot be done with POSIX utilities, and must be done with a library like the included [namespace library](https://github.com/Enstore-org/enstore/blob/develop/src/namespace.py).
+Writing layers cannot simply be done with POSIX utilities, and is best done with a library like the included [namespace library](https://github.com/Enstore-org/enstore/blob/develop/src/namespace.py), written in Python.
 
 Note this metadata is also stored in the enstoredb, and is typically not used by Enstore, although Enstore and related utilities sometimes check to ensure consistency between the data sources.
