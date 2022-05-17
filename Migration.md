@@ -29,6 +29,8 @@ To create a new copy of the source data on the new media:
 ** This is just an arbitrary design decision — easier for debugging.
 * The destination file has its own [[bfid]] and file record in enstoredb, and [[pnfsid]] and layers in [[PNFS]].
 
+![Enstore migration: copying](https://github.com/Enstore-org/enstore/blob/develop/doc/migration/copying.png?raw=true)
+
 ### Metadata Swap
 
 To update source file's [[PNFS]] metadata so to match the destination file, without changing [[PNFSID]]:
@@ -38,6 +40,8 @@ To update source file's [[PNFS]] metadata so to match the destination file, with
 *** Now, the original (source) [[PNFS]] entry is pointing to the new (destination) file in Enstore.
 ** in enstoredb, the pnfs_id on the destination file record (which up until now pointed to the file under /Migration/) is set to the source file's pnfs_id.
 ** in enstoredb, the pnfs_path in the destination file record is set to the source file’s pnfs_path (the one without /Migration/ in it).
+
+![Enstore migration: metadata_swap](https://github.com/Enstore-org/enstore/blob/develop/doc/migration/metadata_swap.png?raw=true)
 
 ### Scanning
 
@@ -55,8 +59,9 @@ To clean up source file metadata and migration artifacts:
 * Remove destination file’s entry from [[PNFS]].
 ** This is no longer needed as the source file's entry in [[PNFS]] has been updated to reference the destination file in Enstore.
 
-## Volume Migration
+![Enstore migration: finalize](https://github.com/Enstore-org/enstore/blob/develop/doc/migration/cleanup.png?raw=true)
 
+## Volume Migration
 
 In *volume migration*, scanning can be postponed to the end after all files are copied / all metadata is swapped. In this case:
 
