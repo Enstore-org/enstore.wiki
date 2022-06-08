@@ -6,7 +6,7 @@ Enstore currently has an automated build and release process for its development
 
 Enstore is built by a github workflow when a change to the [rpm_version file](https://github.com/Enstore-org/enstore/blob/develop/rpm_version) (or when the workflow is triggered manually, but this can lead to tag collisions).
 
-The intended workflow is for developers to:
+The intended developer workflow is for developers to:
 
 1. Make changes to code, and push to develop branch
    1. Changes to src/ or modules/ directory result in an automatic run of the unit test workflow
