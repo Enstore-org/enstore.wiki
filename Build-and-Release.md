@@ -21,6 +21,10 @@ The workflow itself:
 1. Creates a [tag](https://github.com/Enstore-org/enstore/tags) in Github with the generated release name as the tag name
 1. Uploads the new RPM as an release artifact of the tag
 
+## Deployment and Promotion
+
+There is currently no standard process for deploying rpms from Github to target instances, or for promoting rpms from nonprod to production. At FNAL, we plan to implement automation to pull new release versions to a local yum repository for staging and evaluation, and then submit qualified code to the production branch for the creation of a prod rpm, but these plans are still in consideration.
+
 ## Known Issues
 
 * Because of templating in the [spec file used for this process](https://github.com/Enstore-org/enstore/blob/develop/spec/enstore_auto.spec), the manual RPM build process is now complicated by the need to run the [build_versioned_spec script](https://github.com/Enstore-org/enstore/blob/develop/build_versioned_spec.sh)
