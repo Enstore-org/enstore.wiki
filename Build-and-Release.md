@@ -9,9 +9,9 @@ Enstore is built by a github workflow when a change to the [rpm_version file](ht
 The intended workflow is for developers to:
 
 1. Make changes to code, and push to develop branch
-1. > Changes to src/ or modules/ directory result in an automatic run of the unit test workflow
+> Changes to src/ or modules/ directory result in an automatic run of the unit test workflow
 1. Bump version number, push to develop branch with a quick description of the version change
-1. > This results in an automatic run of the build and release workflow
+> This results in an automatic run of the build and release workflow
 
 The workflow itself:
 
