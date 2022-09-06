@@ -38,7 +38,7 @@ _(Values have been modified)_
 -rw-r--r-- 5337 root root 4 Feb 11  2003 /pnfs/fs/usr/user/exp/run/.(tag)(storage_group)
 ```
 
-Note, PNFS does not know the meaning of these tags, they are interpreted by the application which utilizes PNFS (in this case encp).
+Note, PNFS does not know the meaning of these tags, they are interpreted by the application which utilizes PNFS (in this case, [[encp]]).
 
 ## Layers
 
