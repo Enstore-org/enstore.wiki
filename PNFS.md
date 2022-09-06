@@ -2,7 +2,7 @@
 
 PNFS is a service that provides namespace functionality for remote storage systems. It does not store file contents, but provides access to file metadata in a POSIX-like directory tree.
 
-Each PNFS node (including directories and files) has a unique [[PNFSID]]. Metadata is associated with directories using tags (more information below), and with files, in Enstore, using layers.
+Each PNFS node (directory or file) has a unique [[PNFSID]]. Metadata is associated with directories using tags (more information below), and with files, in Enstore, using layers.
 
 ## Tags
 
