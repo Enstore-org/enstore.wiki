@@ -6,7 +6,7 @@ Each PNFS node (directory or file) has a unique [[PNFSID]]. Metadata is associat
 
 ## Tags
 
-Tags are key:value metadata pairs associated with directories. They can be viewed using POSIX interface utilities:
+Tags are key:value metadata pairs associated with directories. They can be viewed using POSIX interface utilities, such as in this example showing the file_family tag:
 
 _(Values have been modified)_
 ```
