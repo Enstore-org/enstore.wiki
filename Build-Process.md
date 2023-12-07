@@ -42,7 +42,7 @@ This workflow does many things, so we will explain each step -
 
 Because our repo is firewalled and can only be accessed from the VPN, it is not possible for Github to push the Enstore rpms directly to our repo. So, we have a script to pull the rpm to our repo on the repo machine. This script is not on Github as we don't want the details of how it scrapes and downloads data to the repo to be public, but it can be found in the root directory of our repo machine. In order to invoke the script, run:
 
-`./download_enstore_releases.sh -d <nonprod_repodir>` for nonprod, or `./download_enstore_releases.sh -p -d <repodir> for prod.
+`./download_enstore_releases.sh -d <nonprod_repodir>` for nonprod, or `./download_enstore_releases.sh -p -d <repodir>` for prod.
 
 In short, this will download the rpms from any releases live on Github which have the correct name and are not currently in the repo, verify their signatures, and update the repos so they are exposed.
 
