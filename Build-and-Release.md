@@ -2,6 +2,8 @@
 
 Enstore currently has an automated build and release process for its development branch only. This is achieved through Github actions. Build attempts can be seen in the actions pane [here](https://github.com/Enstore-org/enstore/actions/workflows/build-rpm-and-release.yml), and successful releases can be found in the releases pane [here](https://github.com/Enstore-org/enstore/releases).
 
+See also: A slightly newer bit of documentation is [here](https://github.com/Enstore-org/enstore/wiki/Build-Process).
+
 ## Workflow Details
 
 Enstore is built by a github workflow when a change to the [rpm_version file](https://github.com/Enstore-org/enstore/blob/develop/rpm_version) (or when the workflow is triggered manually, but this can lead to tag collisions).
