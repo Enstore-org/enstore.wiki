@@ -20,6 +20,8 @@ This is typically built on a test Enstore machine when changes need to be made, 
 
 Enstore is built, signed, and released in the 'Build RPM and Release' workflow which is defined in this repo [here](https://github.com/Enstore-org/enstore/blob/develop/.github/workflows/build-rpm-and-release.yml).
 
+This workflow **runs automatically when [the rpm_version file](https://github.com/Enstore-org/enstore/blob/develop/rpm_version) is updated on the production or develop branch.** It can also be run manually on other branches, but if [the rpm_version file](https://github.com/Enstore-org/enstore/blob/develop/rpm_version) has not been updated in that branch it will result in a naming collision with instance that has already run on the develop branch.
+
 This workflow does many things, so we will explain each step -
 
 1. Prepare Build Files: Moves some files around to prepare for build.
